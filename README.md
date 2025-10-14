@@ -11,3 +11,6 @@ The POC problem in simple words was to be able to detect the man-made changes on
 - Siamese UNet
 - Change Transformer
   Thanks to the research paper authors for the deep neural network models.
+
+Can not attach the trained models in the repository due to memory constraints, but incase you require them for any good causes feel free to contact.  
+We all share the responsibility of saving the GPU resources from repeatative tasks as training the same code on same dataset, it is better for the environment that way. 
